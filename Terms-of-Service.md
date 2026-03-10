@@ -1,7 +1,7 @@
 Terms of Service for ShotSchedule
 
-Effective Date: [Insert Effective Date]
-Last Updated: [Insert Last Updated Date]
+Effective Date: 3/7/2026
+Last Updated: 3/10/2026
 
 These Terms of Service (“Terms”) govern your access to and use of the ShotSchedule mobile application, website, content, features, and related services (collectively, the “Service”) operated by John Steinmetz (“we,” “us,” or “our”). If you have questions about these Terms, you may contact us at jsteinmetz096@gmail.com.
 
